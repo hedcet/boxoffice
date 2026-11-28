@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kasaragod,10:30,"MagicFramesMehboobTheatreComplex4KKasaragod|0b4d",Executive,₹129.7,121,16,Tamil,2D
+Trivandrum,11:00,"SreeKaleeswarySreeSaraswathy2K3DKaliyikkav|53b3",RoyalCircle,₹160,161,161,Tamil,2D
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|4a38",Balcony,₹150,33,8,Tamil,2D
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|4a38",FirstClass,₹120,152,0,Tamil,2D
+Trivandrum,11:00,"SriKalidasMPlex4KRGBLaserAtmosKattakkada|fb4f",Sofa,₹200,4,0,Tamil,2D
+Trivandrum,11:00,"SriKalidasMPlex4KRGBLaserAtmosKattakkada|fb4f",Gold,₹180,173,0,Tamil,2D
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|f359",Balcony,₹150,33,8,Tamil,2D
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|f359",FirstClass,₹120,152,21,Tamil,2D
+Malappuram,11:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|1dd3",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,14:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|ca5b",DiamondCircle,₹105,181,0,Tamil,2D
