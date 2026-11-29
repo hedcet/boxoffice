@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,18:00,"IMPBigScreenRGBLaser3DATMOSPadanthalumoodu|422b",UniqueCircle,₹150,370,0,Tamil,2D
+Trivandrum,21:00,"IMPBigScreenRGBLaser3DATMOSPadanthalumoodu|827f",UniqueCircle,₹150,370,0,Tamil,2D
+Trivandrum,13:15,"PVRLULULuluInternationalShoppingMallTrivandrum|3ac1",ReclinerRows,₹500,8,3,Tamil,2D
+Trivandrum,13:15,"PVRLULULuluInternationalShoppingMallTrivandrum|3ac1",ClassicRows,₹220,65,31,Tamil,2D
+Trivandrum,13:15,"PVRLULULuluInternationalShoppingMallTrivandrum|3ac1",PrimeRows,₹230,34,23,Tamil,2D
