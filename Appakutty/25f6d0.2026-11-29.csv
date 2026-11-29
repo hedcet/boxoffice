@@ -1,0 +1,7 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|511e",Balcony,₹150,33,8,Tamil,2D
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|511e",FirstClass,₹120,152,5,Tamil,2D
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|d91f",FirstClass,₹129.8,185,7,Tamil,2D
+Palakkad,18:00,"VrindavanTheatreKozhinjampara|9ee9",FirstClass,₹129.8,185,0,Tamil,2D
+Palakkad,18:00,"VrindavanTheatreKozhinjampara|3b62",Balcony,₹150,33,33,Tamil,2D
+Palakkad,18:00,"VrindavanTheatreKozhinjampara|3b62",FirstClass,₹120,152,13,Tamil,2D
