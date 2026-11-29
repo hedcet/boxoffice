@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|3796",Balcony,₹150,33,33,Tamil,2D
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|3796",FirstClass,₹120,152,15,Tamil,2D
+Malappuram,11:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|91a7",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,14:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|c51d",DiamondCircle,₹105,181,0,Tamil,2D
