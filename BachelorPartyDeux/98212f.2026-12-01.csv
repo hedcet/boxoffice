@@ -1,0 +1,9 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,10:30,"PalaxiCinemasHiLITEMALLKozhikode|8acb",Recliner,₹599,108,0,Malayalam,2D
+Idukki,14:00,"SilverHillsNaxaCinemas4KDolbyATMOS|fa76",Silver,₹129.8,80,2,Malayalam,2D
+Ernakulam,17:10,"CinepolisCentreSquareMallErnakulamKochi|cfdb",Normal,₹99,13,1,Malayalam,2D
+Ernakulam,17:10,"CinepolisCentreSquareMallErnakulamKochi|cfdb",Executive,₹129,26,7,Malayalam,2D
+Ernakulam,17:10,"CinepolisCentreSquareMallErnakulamKochi|cfdb",Premium,₹149,61,54,Malayalam,2D
+Trivandrum,22:30,"PVRLULULuluInternationalShoppingMallTrivandrum|136a",Classic,₹170,70,6,Malayalam,2D
+Trivandrum,22:30,"PVRLULULuluInternationalShoppingMallTrivandrum|136a",Prime,₹190,51,4,Malayalam,2D
+Trivandrum,22:30,"PVRLULULuluInternationalShoppingMallTrivandrum|136a",Recliner,₹350,7,4,Malayalam,2D
