@@ -1,0 +1,10 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,14:30,"PalaxiCinemasHiLITEMALLKozhikode|1f0c",Recliner,₹480,16,1,English,2D
+Kozhikode,14:30,"PalaxiCinemasHiLITEMALLKozhikode|1f0c",Premium,₹260,81,0,English,2D
+Kozhikode,14:30,"PalaxiCinemasHiLITEMALLKozhikode|1f0c",Executive,₹180,13,0,English,2D
+Kozhikode,14:30,"PalaxiCinemasHiLITEMALLKozhikode|1f0c",Lounger,₹280,10,0,English,2D
+Ernakulam,13:40,"CinepolisCentreSquareMallErnakulamKochi|bd58",Normal,₹140,24,0,English,2D
+Ernakulam,13:40,"CinepolisCentreSquareMallErnakulamKochi|bd58",Executive,₹150,45,0,English,2D
+Ernakulam,13:40,"CinepolisCentreSquareMallErnakulamKochi|bd58",Premium,₹160,53,2,English,2D
+Ernakulam,13:40,"CinepolisCentreSquareMallErnakulamKochi|bd58",PremiumXl,₹200,13,3,English,2D
+Ernakulam,13:40,"CinepolisCentreSquareMallErnakulamKochi|bd58",PremiumPlus,₹170,28,0,English,2D
