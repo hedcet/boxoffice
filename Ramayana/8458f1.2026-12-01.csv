@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Idukki,11:00,"ChandanaCinemaMarayur|48ab",BoxLeft,₹140,17,0,Tamil,2D
+Idukki,11:00,"ChandanaCinemaMarayur|48ab",BoxRight,₹140,17,17,Tamil,2D
+Idukki,11:00,"ChandanaCinemaMarayur|48ab",FirstClasss,₹129.19,355,327,Tamil,2D
+Idukki,14:30,"ChandanaCinemaMarayur|c143",BoxLeft,₹140,17,0,Tamil,2D
+Idukki,14:30,"ChandanaCinemaMarayur|c143",BoxRight,₹140,17,17,Tamil,2D
+Idukki,14:30,"ChandanaCinemaMarayur|c143",FirstClasss,₹129.19,355,327,Tamil,2D
+Idukki,17:45,"ChandanaCinemaMarayur|2baf",BoxLeft,₹140,17,0,Tamil,2D
+Idukki,17:45,"ChandanaCinemaMarayur|2baf",BoxRight,₹140,17,17,Tamil,2D
+Idukki,17:45,"ChandanaCinemaMarayur|2baf",FirstClasss,₹129.19,355,327,Tamil,2D
+Idukki,21:00,"ChandanaCinemaMarayur|1019",BoxLeft,₹140,17,0,Tamil,2D
+Idukki,21:00,"ChandanaCinemaMarayur|1019",BoxRight,₹140,17,17,Tamil,2D
+Idukki,21:00,"ChandanaCinemaMarayur|1019",FirstClasss,₹129.19,355,197,Tamil,2D
