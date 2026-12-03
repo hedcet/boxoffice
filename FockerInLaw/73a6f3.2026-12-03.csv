@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,10:15,"PalaxiCinemasHiLITEMALLKozhikode|40c9",Recliner,₹480,18,0,English,2D
+Kozhikode,10:15,"PalaxiCinemasHiLITEMALLKozhikode|40c9",Premium,₹260,136,0,English,2D
+Kozhikode,10:15,"PalaxiCinemasHiLITEMALLKozhikode|40c9",Executive,₹180,15,0,English,2D
+Kozhikode,10:15,"PalaxiCinemasHiLITEMALLKozhikode|40c9",Lounger,₹280,12,0,English,2D
