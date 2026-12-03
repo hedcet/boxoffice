@@ -1,0 +1,9 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|5bdd",SofaSeat,₹236,73,0,,
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|5bdd",Platinum,₹184.8,418,14,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|0001",SofaSeat,₹235,41,2,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|0001",Gold,₹160,288,21,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|ac43",SofaSeat,₹236,73,15,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|ac43",Platinum,₹184.8,418,58,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|be68",SofaSeat,₹235,41,16,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|be68",Gold,₹160,288,30,,
