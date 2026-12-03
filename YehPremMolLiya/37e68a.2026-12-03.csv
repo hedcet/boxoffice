@@ -1,0 +1,10 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kasaragod,22:45,"MagicFramesMehboobTheatreComplex4KKasaragod|1771",Executive,₹129.7,175,0,Hindi,2D
+Trivandrum,12:45,"CinepolisMOTEanchakkalThiruvananthapuram|88e9",PlatinumPremium,₹250,25,0,Hindi,2D
+Trivandrum,12:45,"CinepolisMOTEanchakkalThiruvananthapuram|88e9",PlatinumExecutive,₹200,32,0,Hindi,2D
+Ernakulam,18:55,"PVRForumMallNH47Kochi|3f06",Classic,₹190,28,0,Hindi,2D
+Ernakulam,18:55,"PVRForumMallNH47Kochi|3f06",Elite,₹230,111,7,Hindi,2D
+Ernakulam,18:55,"PVRForumMallNH47Kochi|3f06",Recliner,₹450,8,4,Hindi,2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|3bf9",Normal,₹180,13,0,Hindi,2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|3bf9",Executive,₹200,26,0,Hindi,2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|3bf9",Premium,₹260,61,2,Hindi,2D
