@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kollam,21:30,"MinervaEmpireCinemazChandamukkuKottarakara|fe2f",Recliner,₹350,21,1,English,3D
+Kollam,21:30,"MinervaEmpireCinemazChandamukkuKottarakara|fe2f",Sofa,₹200,120,0,English,3D
+Kollam,21:30,"MinervaEmpireCinemazChandamukkuKottarakara|fe2f",Diamond,₹150,233,0,English,3D
+Kollam,21:30,"MinervaEmpireCinemazChandamukkuKottarakara|fe2f",Lounger,₹250,9,0,English,3D
