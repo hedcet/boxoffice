@@ -1,0 +1,8 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,23:00,"PalaxiCinemasHiLITEMALLKozhikode|85e8",Recliner,₹480,16,1,English,2D
+Kozhikode,23:00,"PalaxiCinemasHiLITEMALLKozhikode|85e8",Premium,₹260,81,0,English,2D
+Kozhikode,23:00,"PalaxiCinemasHiLITEMALLKozhikode|85e8",Executive,₹180,13,0,English,2D
+Kozhikode,23:00,"PalaxiCinemasHiLITEMALLKozhikode|85e8",Lounger,₹280,10,0,English,2D
+Trivandrum,10:30,"PVRLULULuluInternationalShoppingMallTrivandrum|860d",Classic,₹400,48,9,English,4DX2D
+Trivandrum,10:30,"PVRLULULuluInternationalShoppingMallTrivandrum|860d",Prime,₹450,32,7,English,4DX2D
+Ernakulam,14:40,"PVRLuluLuluInternationalShoppingMallKochi|60ba",Classic,₹350,116,37,English,4DX2D
