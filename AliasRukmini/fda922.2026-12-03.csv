@@ -1,0 +1,17 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,19:35,"PVRForumMallNH47Kochi|b1ad",Classic,₹190,24,2,Telugu,2D
+Ernakulam,19:35,"PVRForumMallNH47Kochi|b1ad",Elite,₹240,111,28,Telugu,2D
+Ernakulam,19:35,"PVRForumMallNH47Kochi|b1ad",Recliner,₹500,10,2,Telugu,2D
+Trivandrum,19:45,"PVRLULULuluInternationalShoppingMallTrivandrum|1425",ReclinerRows,₹450,7,0,Telugu,2D
+Trivandrum,19:45,"PVRLULULuluInternationalShoppingMallTrivandrum|1425",ClassicRows,₹220,77,24,Telugu,2D
+Trivandrum,19:45,"PVRLULULuluInternationalShoppingMallTrivandrum|1425",ExtraLegroomRows,₹240,15,3,Telugu,2D
+Trivandrum,19:45,"PVRLULULuluInternationalShoppingMallTrivandrum|1425",PrimeRows,₹250,45,22,Telugu,2D
+Trivandrum,21:45,"PVRLULULuluInternationalShoppingMallTrivandrum|ce8a",Classic,₹170,60,3,Telugu,2D
+Trivandrum,21:45,"PVRLULULuluInternationalShoppingMallTrivandrum|ce8a",Prime,₹190,39,5,Telugu,2D
+Trivandrum,21:45,"PVRLULULuluInternationalShoppingMallTrivandrum|ce8a",Recliner,₹350,8,2,Telugu,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|db6f",Classic,₹190,28,1,Telugu,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|db6f",Elite,₹240,111,20,Telugu,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|db6f",Recliner,₹500,8,0,Telugu,2D
+Ernakulam,23:30,"CinepolisCentreSquareMallErnakulamKochi|854a",Normal,₹180,13,0,Telugu,2D
+Ernakulam,23:30,"CinepolisCentreSquareMallErnakulamKochi|854a",Executive,₹200,26,0,Telugu,2D
+Ernakulam,23:30,"CinepolisCentreSquareMallErnakulamKochi|854a",Premium,₹220,67,3,Telugu,2D
