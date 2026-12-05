@@ -1,0 +1,15 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,18:00,"VCinemaMCRoadKoothattukulam|7c49",Gold,₹170,50,19,Malayalam,2D
+Ernakulam,18:00,"VCinemaMCRoadKoothattukulam|7c49",Silver,₹150,104,4,Malayalam,2D
+Ernakulam,18:15,"IssacsMariaTheatre|f6f4",VipRecliner,₹575,10,0,,
+Ernakulam,18:15,"IssacsMariaTheatre|f6f4",PlatinumRecliner,₹475,6,4,,
+Ernakulam,18:15,"IssacsMariaTheatre|f6f4",Gold,₹270,211,65,,
+Ernakulam,18:15,"IssacsMariaTheatre|f6f4",Silver,₹245,248,22,,
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|44af",SofaSeat,₹235,73,14,,
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|44af",Platinum,₹184.8,418,4,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|28ba",SofaSeat,₹235,41,19,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|28ba",Gold,₹160,288,37,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|b6a5",SofaSeat,₹235,73,27,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|b6a5",Platinum,₹184.8,418,70,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|c0ea",SofaSeat,₹235,41,40,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|c0ea",Gold,₹160,288,113,,
