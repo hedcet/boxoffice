@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,21:45,"AriesplexSLCinemasCinionicDolbyAtmos|ae55",Executive,₹105,70,20,Malayalam,2D
+Ernakulam,10:40,"CinepolisCentreSquareMallErnakulamKochi|7d32",Normal,₹99,13,0,Malayalam,2D
+Ernakulam,10:40,"CinepolisCentreSquareMallErnakulamKochi|7d32",Executive,₹99,26,14,Malayalam,2D
+Ernakulam,10:40,"CinepolisCentreSquareMallErnakulamKochi|7d32",Premium,₹130,67,55,Malayalam,2D
+Ernakulam,10:50,"PVRForumMallNH47Kochi|30c3",Classic,₹92,22,0,Malayalam,2D
+Ernakulam,10:50,"PVRForumMallNH47Kochi|30c3",Elite,₹149,85,66,Malayalam,2D
+Trivandrum,12:50,"PVRLULULuluInternationalShoppingMallTrivandrum|aea6",ReclinerRows,₹92.81,7,7,Malayalam,2D
+Trivandrum,12:50,"PVRLULULuluInternationalShoppingMallTrivandrum|aea6",ClassicRows,₹92.81,77,32,Malayalam,2D
+Trivandrum,12:50,"PVRLULULuluInternationalShoppingMallTrivandrum|aea6",ExtraLegroomRows,₹92.81,15,15,Malayalam,2D
+Trivandrum,12:50,"PVRLULULuluInternationalShoppingMallTrivandrum|aea6",PrimeRows,₹92.81,45,44,Malayalam,2D
