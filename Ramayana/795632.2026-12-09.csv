@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,18:00,"IssacsMariaTheatre|5f02",VipRecliner,₹575,10,0,,
+Ernakulam,18:00,"IssacsMariaTheatre|5f02",PlatinumRecliner,₹475,6,0,,
+Ernakulam,18:00,"IssacsMariaTheatre|5f02",Gold,₹270,211,9,,
+Ernakulam,18:00,"IssacsMariaTheatre|5f02",Silver,₹245,248,2,,
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|27bd",SofaSeat,₹235,73,0,,
+Wayanad,10:45,"AiswaryaCinemasSultanBathery|27bd",Platinum,₹184.8,418,0,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|d032",SofaSeat,₹235,41,2,,
+Wayanad,14:00,"AiswaryaCinemasSultanBathery|d032",Gold,₹160,288,5,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|742c",SofaSeat,₹235,73,3,,
+Wayanad,17:30,"AiswaryaCinemasSultanBathery|742c",Platinum,₹184.8,418,23,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|95c1",SofaSeat,₹235,41,0,,
+Wayanad,20:45,"AiswaryaCinemasSultanBathery|95c1",Gold,₹160,288,11,,
