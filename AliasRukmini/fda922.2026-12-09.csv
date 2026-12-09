@@ -1,0 +1,8 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,17:00,"PalaxiCinemasHiLITEMALLKozhikode|85a8",Recliner,₹299,108,8,Telugu,2D
+Trivandrum,18:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caa",ReclinerRows,₹450,7,1,Telugu,2D
+Trivandrum,18:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caa",ClassicRows,₹180,77,1,Telugu,2D
+Trivandrum,18:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caa",ExtraLegroomRows,₹240,15,0,Telugu,2D
+Trivandrum,18:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caa",PrimeRows,₹210,45,4,Telugu,2D
+Trivandrum,19:40,"CinepolisMOTEanchakkalThiruvananthapuram|2880",VipPremium,₹400,12,0,Telugu,2D
+Trivandrum,19:40,"CinepolisMOTEanchakkalThiruvananthapuram|2880",VipExecutive,₹350,18,0,Telugu,2D
