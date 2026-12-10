@@ -1,0 +1,15 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|ebd4",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,11:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|ebd4",EconomyClass,₹105,105,0,Tamil,2D
+Palakkad,11:00,"RavirajComplexACKozhinjampara|40cf",Recliner,₹300,15,0,Tamil,2D
+Palakkad,11:00,"RavirajComplexACKozhinjampara|40cf",FirstClass,₹129.8,234,21,Tamil,2D
+Palakkad,14:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|4cb2",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,14:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|4cb2",EconomyClass,₹105,105,0,Tamil,2D
+Palakkad,18:00,"RavirajComplexACKozhinjampara|c278",FirstClass,₹129.8,163,17,Tamil,2D
+Ernakulam,12:55,"CinepolisVIPCentreSquareMallErnakulamKochi|82ee",VipExecutive,₹400,20,1,Telugu,2D
+Ernakulam,12:55,"CinepolisVIPCentreSquareMallErnakulamKochi|82ee",VipPremium,₹450,45,2,Telugu,2D
+Trivandrum,13:20,"PVRLULULuluInternationalShoppingMallTrivandrum|c3a9",Classic,₹180,70,1,Tamil,2D
+Trivandrum,13:20,"PVRLULULuluInternationalShoppingMallTrivandrum|c3a9",Prime,₹210,51,0,Tamil,2D
+Trivandrum,13:20,"PVRLULULuluInternationalShoppingMallTrivandrum|c3a9",Recliner,₹400,7,0,Tamil,2D
+Trivandrum,22:40,"CinepolisMOTEanchakkalThiruvananthapuram|10e2",PlatinumPremium,₹250,25,0,Telugu,2D
+Trivandrum,22:40,"CinepolisMOTEanchakkalThiruvananthapuram|10e2",PlatinumExecutive,₹200,32,2,Telugu,2D
