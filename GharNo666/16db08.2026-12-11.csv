@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,16:40,"CinepolisSecuraCentreKannur|1626",Normal,₹160,12,0,Hindi,2D
+Kannur,16:40,"CinepolisSecuraCentreKannur|1626",Executive,₹180,36,0,Hindi,2D
+Kannur,16:40,"CinepolisSecuraCentreKannur|1626",Premium,₹200,80,0,Hindi,2D
+Kannur,16:40,"CinepolisSecuraCentreKannur|1626",PremiumXl,₹240,17,0,Hindi,2D
+Kannur,16:40,"CinepolisSecuraCentreKannur|1626",PremiumPlus,₹220,24,0,Hindi,2D
+Kannur,19:10,"CinepolisSecuraCentreKannur|02c9",Normal,₹160,12,0,Hindi,2D
+Kannur,19:10,"CinepolisSecuraCentreKannur|02c9",Executive,₹180,36,0,Hindi,2D
+Kannur,19:10,"CinepolisSecuraCentreKannur|02c9",Premium,₹200,80,0,Hindi,2D
+Kannur,19:10,"CinepolisSecuraCentreKannur|02c9",PremiumXl,₹240,17,0,Hindi,2D
+Kannur,19:10,"CinepolisSecuraCentreKannur|02c9",PremiumPlus,₹220,24,0,Hindi,2D
