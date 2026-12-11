@@ -1,0 +1,12 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,14:30,"AashirvadCineplexxKozhikode|78c8",Platinum,₹220,27,11,Malayalam,2D
+Kozhikode,14:30,"AashirvadCineplexxKozhikode|78c8",Gold,₹200,54,14,Malayalam,2D
+Kozhikode,16:30,"ARCCoronation4KDolbyAtmos|2a2e",Elite,₹160,146,42,Malayalam,2D
+Kozhikode,18:00,"PalaxiCinemasHiLITEMALLKozhikode|4cdc",Recliner,₹480,19,0,Malayalam,2D
+Kozhikode,18:00,"PalaxiCinemasHiLITEMALLKozhikode|4cdc",Premium,₹260,124,65,Malayalam,2D
+Kozhikode,18:00,"PalaxiCinemasHiLITEMALLKozhikode|4cdc",Executive,₹180,16,1,Malayalam,2D
+Kozhikode,18:00,"PalaxiCinemasHiLITEMALLKozhikode|4cdc",Lounger,₹280,13,0,Malayalam,2D
+Kozhikode,21:30,"AashirvadCineplexxKozhikode|bd1f",Platinum,₹220,27,24,Malayalam,2D
+Kozhikode,21:30,"AashirvadCineplexxKozhikode|bd1f",Gold,₹200,54,34,Malayalam,2D
+Malappuram,14:30,"GovindaCinemasUnipolarBeam3DKuttippuramRoadEdappal|b70a",Diamond,₹105,143,2,Malayalam,2D
+Malappuram,21:15,"GovindaCinemasUnipolarBeam3DKuttippuramRoadEdappal|01bb",Diamond,₹105,143,2,Malayalam,2D
