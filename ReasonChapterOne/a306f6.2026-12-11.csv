@@ -1,0 +1,14 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,10:20,"MagicFramesDowntownMallThalassery|da38",Platinum,₹300,11,0,Malayalam,2D
+Kannur,10:20,"MagicFramesDowntownMallThalassery|da38",Gold,₹180,135,0,Malayalam,2D
+Kannur,16:30,"ArchanaCineplexRGBLaser4K3DATMOSPayyanur|7c2c",Standard,₹129.7,125,69,Malayalam,2D
+Alappuzha,16:30,"SaiCineplexxOachira|ccb8",Diamond,₹250,27,23,Malayalam,2D
+Alappuzha,16:30,"SaiCineplexxOachira|ccb8",Gold,₹180,126,32,Malayalam,2D
+Kozhikode,17:30,"ARCCoronation4KDolbyAtmos|4572",Elite,₹160,146,85,Malayalam,2D
+Kozhikode,21:30,"AshokCNC4KDolbyAtmosTrippleBeam3DVadakara|5438",Platinum,₹129.8,120,9,Malayalam,2D
+Kozhikode,11:00,"MallikaPlexDolbyAtmosNearFerokeOldBridgeCalicut|2f32",Executive,₹129.8,192,13,Malayalam,2D
+Trivandrum,14:00,"PVRLULULuluInternationalShoppingMallTrivandrum|e7fe",ReclinerRows,₹400,8,0,Malayalam,2D
+Trivandrum,14:00,"PVRLULULuluInternationalShoppingMallTrivandrum|e7fe",ClassicRows,₹180,65,8,Malayalam,2D
+Trivandrum,14:00,"PVRLULULuluInternationalShoppingMallTrivandrum|e7fe",PrimeRows,₹210,34,21,Malayalam,2D
+Kozhikode,14:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|a842",Executive,₹129.8,215,7,Malayalam,2D
+Kasaragod,17:30,"VGMMultiplexKanhangad|b2bd",VgmGreen,₹190,160,67,Malayalam,2D
