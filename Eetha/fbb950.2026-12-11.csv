@@ -1,0 +1,15 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,18:20,"PVRForumMallNH47Kochi|d947",LuxePrime,₹600,42,29,Hindi,2D
+Ernakulam,18:20,"PVRForumMallNH47Kochi|d947",Luxe,₹500,16,2,Hindi,2D
+Ernakulam,18:55,"CinepolisCentreSquareMallErnakulamKochi|8e75",Normal,₹180,24,1,Hindi,2D
+Ernakulam,18:55,"CinepolisCentreSquareMallErnakulamKochi|8e75",Executive,₹200,45,16,Hindi,2D
+Ernakulam,18:55,"CinepolisCentreSquareMallErnakulamKochi|8e75",Premium,₹260,53,28,Hindi,2D
+Ernakulam,18:55,"CinepolisCentreSquareMallErnakulamKochi|8e75",PremiumXl,₹300,13,10,Hindi,2D
+Ernakulam,18:55,"CinepolisCentreSquareMallErnakulamKochi|8e75",PremiumPlus,₹280,28,8,Hindi,2D
+Trivandrum,22:00,"PVRLULULuluInternationalShoppingMallTrivandrum|16a9",LuxePrime,₹700,26,25,Hindi,2D
+Trivandrum,22:00,"PVRLULULuluInternationalShoppingMallTrivandrum|16a9",Luxe,₹600,24,24,Hindi,2D
+Ernakulam,22:30,"PVRLuluLuluInternationalShoppingMallKochi|4cd7",ReclinerRows,₹550,10,4,Hindi,2D
+Ernakulam,22:30,"PVRLuluLuluInternationalShoppingMallKochi|4cd7",ClassicRows,₹200,39,0,Hindi,2D
+Ernakulam,22:30,"PVRLuluLuluInternationalShoppingMallKochi|4cd7",ExtraLegroomRows,₹280,17,15,Hindi,2D
+Ernakulam,22:30,"PVRLuluLuluInternationalShoppingMallKochi|4cd7",ClassicPlusRows,₹230,91,45,Hindi,2D
+Ernakulam,22:30,"PVRLuluLuluInternationalShoppingMallKochi|4cd7",PrimeRows,₹250,51,36,Hindi,2D
