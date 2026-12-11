@@ -1,0 +1,12 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,21:40,"PVRLULULuluInternationalShoppingMallTrivandrum|dad0",ReclinerRows,₹400,7,1,English,2D
+Trivandrum,21:40,"PVRLULULuluInternationalShoppingMallTrivandrum|dad0",ClassicRows,₹180,77,6,English,2D
+Trivandrum,21:40,"PVRLULULuluInternationalShoppingMallTrivandrum|dad0",ExtraLegroomRows,₹280,15,5,English,2D
+Trivandrum,21:40,"PVRLULULuluInternationalShoppingMallTrivandrum|dad0",PrimeRows,₹230,45,27,English,2D
+Thrissur,22:10,"INOXSobhaCityMallPuzhakkalThrissur|8787",Club,₹200,66,9,English,2D
+Thrissur,22:10,"INOXSobhaCityMallPuzhakkalThrissur|8787",Executive,₹140,18,0,English,2D
+Thrissur,22:10,"INOXSobhaCityMallPuzhakkalThrissur|8787",RoyalRecliner,₹400,10,1,English,2D
+Thrissur,22:10,"INOXSobhaCityMallPuzhakkalThrissur|8787",Royal,₹220,28,18,English,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|2321",Classic,₹170,28,0,English,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|2321",Elite,₹210,111,10,English,2D
+Ernakulam,22:30,"PVRForumMallNH47Kochi|2321",Recliner,₹450,8,0,English,2D
