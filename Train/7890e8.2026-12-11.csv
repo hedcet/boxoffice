@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:00,"CowmalyaTheatreKozhinjampara|0656",Gold,₹129.8,202,12,Tamil,2D
+Kollam,14:30,"MinervaEmpireCinemazChandamukkuKottarakara|8f72",Recliner,₹350,14,0,Tamil,2D
+Kollam,14:30,"MinervaEmpireCinemazChandamukkuKottarakara|8f72",Sofa,₹200,62,0,Tamil,2D
+Kollam,14:30,"MinervaEmpireCinemazChandamukkuKottarakara|8f72",Diamond,₹150,140,0,Tamil,2D
+Palakkad,21:00,"CowmalyaTheatreKozhinjampara|c813",Gold,₹129.8,202,12,Tamil,2D
