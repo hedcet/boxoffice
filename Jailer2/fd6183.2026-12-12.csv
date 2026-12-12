@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,18:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|d0a0",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,18:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|d0a0",EconomyClass,₹105,105,0,Tamil,2D
+Palakkad,21:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|7700",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,21:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|7700",EconomyClass,₹105,105,0,Tamil,2D
