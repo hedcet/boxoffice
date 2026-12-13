@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,16:30,"CinepolisMOTEanchakkalThiruvananthapuram|f501",VipPremium,₹400,12,0,Hindi,2D
+Trivandrum,16:30,"CinepolisMOTEanchakkalThiruvananthapuram|f501",VipExecutive,₹350,18,0,Hindi,2D
+Kannur,16:55,"CinepolisSecuraCentreKannur|a290",Normal,₹180,10,0,Hindi,2D
+Kannur,16:55,"CinepolisSecuraCentreKannur|a290",Executive,₹240,33,0,Hindi,2D
+Kannur,16:55,"CinepolisSecuraCentreKannur|a290",Premium,₹260,62,0,Hindi,2D
+Ernakulam,17:00,"CinepolisCentreSquareMallErnakulamKochi|a0cd",Normal,₹180,7,0,Hindi,2D
+Ernakulam,17:00,"CinepolisCentreSquareMallErnakulamKochi|a0cd",Executive,₹200,40,0,Hindi,2D
+Ernakulam,17:00,"CinepolisCentreSquareMallErnakulamKochi|a0cd",Premium,₹260,51,0,Hindi,2D
+Kozhikode,19:20,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|bcc0",Normal,₹200,14,1,Hindi,2D
+Kozhikode,19:20,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|bcc0",Executive,₹220,45,0,Hindi,2D
+Kozhikode,19:20,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|bcc0",Premium,₹240,62,0,Hindi,2D
+Kozhikode,19:20,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|bcc0",PremiumXl,₹260,25,0,Hindi,2D
