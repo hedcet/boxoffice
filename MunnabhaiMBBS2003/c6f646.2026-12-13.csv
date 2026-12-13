@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,14:00,"PVRMymoonKochi|2e04",ReclinerRows,₹299,10,4,Hindi,2D
+Ernakulam,14:00,"PVRMymoonKochi|2e04",ClassicRows,₹99,15,0,Hindi,2D
+Ernakulam,14:00,"PVRMymoonKochi|2e04",ExtraLegroomRows,₹169,12,0,Hindi,2D
+Ernakulam,14:00,"PVRMymoonKochi|2e04",ClassicPlusRows,₹139,36,0,Hindi,2D
+Ernakulam,14:00,"PVRMymoonKochi|2e04",PrimeRows,₹149,18,6,Hindi,2D
