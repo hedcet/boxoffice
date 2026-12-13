@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,10:10,"PVRLuluLuluInternationalShoppingMallKochi|9d90",Classic,₹199,116,46,Japanese,4DX2D
+Ernakulam,12:55,"PVRLuluLuluInternationalShoppingMallKochi|f932",Classic,₹199,116,94,Japanese,4DX2D
+Ernakulam,18:45,"PVRLuluLuluInternationalShoppingMallKochi|aaa9",Classic,₹199,116,107,Japanese,4DX2D
+Trivandrum,18:45,"PVRLULULuluInternationalShoppingMallTrivandrum|8ed9",Classic,₹500,48,20,Japanese,4DX2D
+Trivandrum,18:45,"PVRLULULuluInternationalShoppingMallTrivandrum|8ed9",Prime,₹550,32,24,Japanese,4DX2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|ff13",Normal,₹350,10,1,Japanese,IMAX2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|ff13",Executive,₹400,54,3,Japanese,IMAX2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|ff13",Premium,₹450,58,21,Japanese,IMAX2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|ff13",PremiumXl,₹550,18,12,Japanese,IMAX2D
+Ernakulam,20:00,"CinepolisCentreSquareMallErnakulamKochi|ff13",PremiumPlus,₹500,86,11,Japanese,IMAX2D
