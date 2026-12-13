@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,12:50,"CinepolisCentreSquareMallErnakulamKochi|939d",Normal,₹450,10,0,English,IMAX2D
+Ernakulam,12:50,"CinepolisCentreSquareMallErnakulamKochi|939d",Executive,₹500,54,11,English,IMAX2D
+Ernakulam,12:50,"CinepolisCentreSquareMallErnakulamKochi|939d",Premium,₹550,58,35,English,IMAX2D
+Ernakulam,12:50,"CinepolisCentreSquareMallErnakulamKochi|939d",PremiumXl,₹650,18,11,English,IMAX2D
+Ernakulam,12:50,"CinepolisCentreSquareMallErnakulamKochi|939d",PremiumPlus,₹600,86,36,English,IMAX2D
