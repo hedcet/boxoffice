@@ -1,0 +1,10 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,13:10,"PVRLULULuluInternationalShoppingMallTrivandrum|42c2",LuxePrime,₹650,26,2,Hindi,2D
+Trivandrum,13:10,"PVRLULULuluInternationalShoppingMallTrivandrum|42c2",Luxe,₹650,24,6,Hindi,2D
+Kannur,19:35,"CinepolisSecuraCentreKannur|683f",Normal,₹180,10,0,Hindi,2D
+Kannur,19:35,"CinepolisSecuraCentreKannur|683f",Executive,₹220,33,0,Hindi,2D
+Kannur,19:35,"CinepolisSecuraCentreKannur|683f",Premium,₹240,62,0,Hindi,2D
+Ernakulam,19:35,"PVRLuluLuluInternationalShoppingMallKochi|b430",LuxePrime,₹500,36,10,Hindi,2D
+Ernakulam,19:35,"PVRLuluLuluInternationalShoppingMallKochi|b430",Luxe,₹450,16,0,Hindi,2D
+Ernakulam,21:50,"PVRForumMallNH47Kochi|d59f",LuxePrime,₹500,42,23,Hindi,2D
+Ernakulam,21:50,"PVRForumMallNH47Kochi|d59f",Luxe,₹400,16,0,Hindi,2D
