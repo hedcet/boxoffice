@@ -1,0 +1,7 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Alappuzha,16:30,"SaiCineplexxOachira|10f9",Diamond,₹250,27,0,Malayalam,2D
+Alappuzha,16:30,"SaiCineplexxOachira|10f9",Gold,₹180,126,16,Malayalam,2D
+Kannur,16:30,"ArchanaCineplexRGBLaser4K3DATMOSPayyanur|bab2",Standard,₹129.7,125,26,Malayalam,2D
+Kozhikode,16:30,"ARCCoronation4KDolbyAtmos|2e75",Elite,₹160,146,45,Malayalam,2D
+Kozhikode,14:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|7f32",Executive,₹129.8,215,6,Malayalam,2D
+Kasaragod,17:30,"VGMMultiplexKanhangad|4ad0",VgmGreen,₹190,160,44,Malayalam,2D
