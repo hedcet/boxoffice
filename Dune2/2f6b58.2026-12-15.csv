@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,14:30,"PVRLULULuluInternationalShoppingMallTrivandrum|bf40",ReclinerRows,₹650,16,2,English,IMAX2D
+Trivandrum,14:30,"PVRLULULuluInternationalShoppingMallTrivandrum|bf40",ClassicRows,₹420,92,0,English,IMAX2D
+Trivandrum,14:30,"PVRLULULuluInternationalShoppingMallTrivandrum|bf40",ExtraLegroomRows,₹480,23,0,English,IMAX2D
+Trivandrum,14:30,"PVRLULULuluInternationalShoppingMallTrivandrum|bf40",PicturePerfect,₹500,0,0,English,IMAX2D
+Trivandrum,14:30,"PVRLULULuluInternationalShoppingMallTrivandrum|bf40",PrimeRows,₹450,46,1,English,IMAX2D
