@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:15,"DreamaxECinemasMayannur|657a",Standard,₹129.8,114,0,Malayalam,2D
+Palakkad,11:30,"CNCCinemas4KAtmosChunnambutharaPalakkad|b9ef",Platinum,₹160,42,0,Malayalam,2D
+Palakkad,11:30,"CNCCinemas4KAtmosChunnambutharaPalakkad|b9ef",Gold,₹129.8,151,0,Malayalam,2D
+Kollam,14:45,"GmaxCinemasJerome3D71JBLKollam|b8e1",Green,₹160,86,0,Malayalam,2D
+Thrissur,18:30,"SreelakshmiCinemaAmballur4K2KLaserProjection|f648",Gold,₹150,145,0,Malayalam,2D
+Thrissur,22:00,"PalaxiCinemasHiLITEMallThrissur|a01c",Recliner,₹300,14,0,Malayalam,2D
+Thrissur,22:00,"PalaxiCinemasHiLITEMallThrissur|a01c",Premium,₹150,96,11,Malayalam,2D
+Thrissur,22:00,"PalaxiCinemasHiLITEMallThrissur|a01c",Executive,₹99,20,4,Malayalam,2D
+Malappuram,18:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|fbcf",DiamondCircle,₹105,143,0,Malayalam,2D
+Malappuram,21:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|983f",DiamondCircle,₹105,143,0,Malayalam,2D
