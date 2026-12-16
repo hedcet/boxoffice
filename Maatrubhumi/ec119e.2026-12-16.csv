@@ -1,0 +1,8 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,19:35,"CinepolisSecuraCentreKannur|1cf3",Normal,₹180,10,0,Hindi,2D
+Kannur,19:35,"CinepolisSecuraCentreKannur|1cf3",Executive,₹220,33,0,Hindi,2D
+Kannur,19:35,"CinepolisSecuraCentreKannur|1cf3",Premium,₹240,67,4,Hindi,2D
+Ernakulam,20:00,"PVRLuluLuluInternationalShoppingMallKochi|fa4c",LuxePrime,₹450,40,11,Hindi,2D
+Ernakulam,20:00,"PVRLuluLuluInternationalShoppingMallKochi|fa4c",Luxe,₹400,16,0,Hindi,2D
+Ernakulam,20:10,"PVRForumMallNH47Kochi|26e1",LuxePrime,₹500,42,2,Hindi,2D
+Ernakulam,20:10,"PVRForumMallNH47Kochi|26e1",Luxe,₹400,16,0,Hindi,2D
