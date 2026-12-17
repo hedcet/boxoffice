@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:00,"RavirajComplexACKozhinjampara|14d9",Recliner,₹300,15,0,Tamil,2D
+Palakkad,11:00,"RavirajComplexACKozhinjampara|14d9",FirstClass,₹129.8,234,21,Tamil,2D
+Palakkad,14:00,"RavirajComplexACKozhinjampara|b753",Recliner,₹300,15,0,Tamil,2D
+Palakkad,14:00,"RavirajComplexACKozhinjampara|b753",FirstClass,₹129.8,234,21,Tamil,2D
+Palakkad,18:00,"RavirajComplexACKozhinjampara|710d",Recliner,₹300,15,0,Tamil,2D
+Palakkad,18:00,"RavirajComplexACKozhinjampara|710d",FirstClass,₹129.8,234,21,Tamil,2D
+Palakkad,21:00,"RavirajComplexACKozhinjampara|0d3b",Recliner,₹300,15,0,Tamil,2D
+Palakkad,21:00,"RavirajComplexACKozhinjampara|0d3b",FirstClass,₹129.8,234,21,Tamil,2D
+Palakkad,17:55,"GowryMovieHouseKollengode|a90c",FirstClass,₹120,129,0,Tamil,2D
+Palakkad,20:55,"GowryMovieHouseKollengode|a348",FirstClass,₹120,129,0,Tamil,2D
