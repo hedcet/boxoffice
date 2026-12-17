@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,14:00,"ARCCoronation4KDolbyAtmos|191a",Elite,₹160,146,48,Malayalam,2D
+Kozhikode,14:15,"AashirvadCineplexxKozhikode|dc57",Platinum,₹220,27,12,Malayalam,2D
+Kozhikode,14:15,"AashirvadCineplexxKozhikode|dc57",Gold,₹200,60,13,Malayalam,2D
+Kozhikode,21:30,"AashirvadCineplexxKozhikode|c935",Platinum,₹220,27,23,Malayalam,2D
+Kozhikode,21:30,"AashirvadCineplexxKozhikode|c935",Gold,₹200,60,22,Malayalam,2D
