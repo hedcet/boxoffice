@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kollam,14:00,"AashirvadCineplexxKottiyam|e829",Sofa,₹250,13,5,Tamil,2D
+Kollam,14:00,"AashirvadCineplexxKottiyam|e829",Platinum,₹210,24,0,Tamil,2D
+Kollam,14:00,"AashirvadCineplexxKottiyam|e829",Gold,₹180,70,4,Tamil,2D
+Kannur,18:00,"LibertyParadiseThalassery|7e65",Gold,₹129.8,214,140,Tamil,2D
+Kannur,21:30,"LibertyParadiseThalassery|c842",Gold,₹129.8,214,142,Tamil,2D
