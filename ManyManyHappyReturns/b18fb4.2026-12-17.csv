@@ -1,0 +1,10 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,11:00,"ARCCoronation4KDolbyAtmos|daf5",Elite,₹160,146,30,Malayalam,2D
+Ernakulam,12:40,"PVRForumMallNH47Kochi|d7ed",Classic,₹150,22,2,Malayalam,2D
+Ernakulam,12:40,"PVRForumMallNH47Kochi|d7ed",Elite,₹190,85,26,Malayalam,2D
+Trivandrum,22:20,"PVRLULULuluInternationalShoppingMallTrivandrum|55c6",Classic,₹220,70,30,Malayalam,2D
+Trivandrum,22:20,"PVRLULULuluInternationalShoppingMallTrivandrum|55c6",Prime,₹250,51,23,Malayalam,2D
+Trivandrum,22:20,"PVRLULULuluInternationalShoppingMallTrivandrum|55c6",Recliner,₹400,7,2,Malayalam,2D
+Ernakulam,22:40,"CinepolisCentreSquareMallErnakulamKochi|3863",Normal,₹150,13,0,Malayalam,2D
+Ernakulam,22:40,"CinepolisCentreSquareMallErnakulamKochi|3863",Executive,₹170,26,21,Malayalam,2D
+Ernakulam,22:40,"CinepolisCentreSquareMallErnakulamKochi|3863",Premium,₹210,67,61,Malayalam,2D
