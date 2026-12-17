@@ -1,0 +1,14 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,10:30,"SumangaliCinemasPayyannur|f614",DiamondCircle,₹130,141,2,Malayalam,2D
+Ernakulam,12:00,"PadmaCinemaKochi|06a7",Platinum,₹160,178,16,Malayalam,2D
+Kannur,13:30,"SumangaliCinemasPayyannur|d76d",DiamondCircle,₹130,141,6,Malayalam,2D
+Kannur,16:30,"SumangaliCinemasPayyannur|1f37",DiamondCircle,₹130,141,0,Malayalam,2D
+Kannur,19:30,"SumangaliCinemasPayyannur|f9b0",DiamondCircle,₹130,141,3,Malayalam,2D
+Ernakulam,21:45,"PadmaCinemaKochi|08ce",Platinum,₹160,178,61,Malayalam,2D
+Kannur,22:30,"SumangaliCinemasPayyannur|ce6b",DiamondCircle,₹130,141,6,Malayalam,2D
+Kozhikode,11:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|b578",Executive,₹129.8,161,9,Malayalam,2D
+Kozhikode,14:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|0f09",Executive,₹129.8,161,15,Malayalam,2D
+Ernakulam,15:55,"PVRForumMallNH47Kochi|c725",Classic,₹150,22,2,Malayalam,2D
+Ernakulam,15:55,"PVRForumMallNH47Kochi|c725",Elite,₹190,85,20,Malayalam,2D
+Kozhikode,18:00,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|a54e",Executive,₹129.8,161,8,Malayalam,2D
+Kozhikode,21:00,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|bdad",Executive,₹129.8,161,7,Malayalam,2D
