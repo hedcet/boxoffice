@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Thrissur,11:30,"ShadowCinemasPazhayannur|54b8",Platinum,₹200,15,0,Tamil,2D
+Thrissur,11:30,"ShadowCinemasPazhayannur|54b8",Gold,₹140,228,0,Tamil,2D
+Thrissur,21:30,"ShadowCinemasPazhayannur|28b2",Platinum,₹200,15,0,Tamil,2D
+Thrissur,21:30,"ShadowCinemasPazhayannur|28b2",Gold,₹140,228,0,Tamil,2D
