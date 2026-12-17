@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Pathanamthitta,11:00,"SCinemasKonni|8707",Platinum,₹150,81,0,Malayalam,2D
+Pathanamthitta,11:00,"SCinemasKonni|8707",Gold,₹105,368,0,Malayalam,2D
+Pathanamthitta,14:30,"SCinemasKonni|150c",Platinum,₹150,81,0,Malayalam,2D
+Pathanamthitta,14:30,"SCinemasKonni|150c",Gold,₹105,368,0,Malayalam,2D
+Pathanamthitta,18:15,"SCinemasKonni|ac9d",Platinum,₹150,81,0,Malayalam,2D
+Pathanamthitta,18:15,"SCinemasKonni|ac9d",Gold,₹105,368,0,Malayalam,2D
+Pathanamthitta,21:30,"SCinemasKonni|bbf0",Platinum,₹150,81,0,Malayalam,2D
+Pathanamthitta,21:30,"SCinemasKonni|bbf0",Gold,₹105,368,0,Malayalam,2D
+Kannur,14:30,"MagicFramesKalpanaCinemas4KLaserAtmosIritty|749d",Platinum,₹250,15,0,Malayalam,2D
+Kannur,14:30,"MagicFramesKalpanaCinemas4KLaserAtmosIritty|749d",Gold,₹150,98,0,Malayalam,2D
+Kannur,18:30,"MagicFramesKalpanaCinemas4KLaserAtmosIritty|a2b5",Platinum,₹250,15,0,Malayalam,2D
+Kannur,18:30,"MagicFramesKalpanaCinemas4KLaserAtmosIritty|a2b5",Gold,₹150,98,29,Malayalam,2D
