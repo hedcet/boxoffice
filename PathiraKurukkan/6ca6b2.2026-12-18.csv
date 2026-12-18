@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,10:30,"RajadhaniCinemasPayyannur|5b77",UpperCircle,₹130,502,106,Malayalam,2D
+Kannur,13:30,"RajadhaniCinemasPayyannur|7e6b",UpperCircle,₹130,502,106,Malayalam,2D
+Kannur,16:30,"RajadhaniCinemasPayyannur|7c10",UpperCircle,₹130,502,106,Malayalam,2D
+Kannur,19:30,"RajadhaniCinemasPayyannur|cbe4",UpperCircle,₹130,502,115,Malayalam,2D
+Kozhikode,18:00,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|d243",Executive,₹129.8,161,24,Malayalam,2D
