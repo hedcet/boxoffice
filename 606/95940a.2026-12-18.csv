@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|0589",Balcony,₹150,33,8,Tamil,2D
+Palakkad,11:00,"VrindavanTheatreKozhinjampara|0589",FirstClass,₹120,152,0,Tamil,2D
+Wayanad,11:30,"VeenaVarnaTheatreMananthavadyAC2K3D|6da8",Diamond,₹129.8,224,0,Tamil,2D
+Malappuram,12:30,"LadderCinemasManjeri|f6fd",Executive,₹150,80,2,Tamil,2D
+Wayanad,14:30,"VeenaVarnaTheatreMananthavadyAC2K3D|a723",Diamond,₹129.8,224,0,Tamil,2D
+Wayanad,17:30,"VeenaVarnaTheatreMananthavadyAC2K3D|6652",Diamond,₹129.8,224,0,Tamil,2D
+Wayanad,20:30,"VeenaVarnaTheatreMananthavadyAC2K3D|2ae9",Diamond,₹129.8,224,0,Tamil,2D
+Malappuram,14:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|9926",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,18:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|6e08",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,21:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|002b",DiamondCircle,₹105,181,0,Tamil,2D
