@@ -1,0 +1,6 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,10:30,"SumangaliCinemasPayyannur|3a93",DiamondCircle,₹130,141,4,Malayalam,2D
+Kannur,13:30,"SumangaliCinemasPayyannur|1e4a",DiamondCircle,₹130,141,0,Malayalam,2D
+Kannur,16:30,"SumangaliCinemasPayyannur|1111",DiamondCircle,₹130,141,3,Malayalam,2D
+Kannur,19:30,"SumangaliCinemasPayyannur|e1c9",DiamondCircle,₹130,141,4,Malayalam,2D
+Kannur,22:30,"SumangaliCinemasPayyannur|6e9b",DiamondCircle,₹130,141,19,Malayalam,2D
