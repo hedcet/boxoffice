@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,12:30,"PVRForumMallNH47Kochi|5da8",Classic,₹170,28,2,Malayalam,2D
+Ernakulam,12:30,"PVRForumMallNH47Kochi|5da8",Elite,₹210,111,42,Malayalam,2D
+Ernakulam,12:30,"PVRForumMallNH47Kochi|5da8",Recliner,₹450,8,4,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|3717",ReclinerRows,₹400,7,5,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|3717",ClassicRows,₹180,77,31,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|3717",ExtraLegroomRows,₹240,15,11,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|3717",PrimeRows,₹250,45,28,Malayalam,2D
+Ernakulam,15:35,"CinepolisCentreSquareMallErnakulamKochi|83aa",Normal,₹150,13,4,Malayalam,2D
+Ernakulam,15:35,"CinepolisCentreSquareMallErnakulamKochi|83aa",Executive,₹170,26,26,Malayalam,2D
+Ernakulam,15:35,"CinepolisCentreSquareMallErnakulamKochi|83aa",Premium,₹210,67,67,Malayalam,2D
+Wayanad,18:00,"JaithraCinemasMadiyurKalpetta|7ab0",Class1,₹150,214,0,Malayalam,2D
+Wayanad,21:30,"JaithraCinemasMadiyurKalpetta|7a16",Class1,₹150,214,0,Malayalam,2D
