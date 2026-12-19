@@ -1,0 +1,16 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,13:30,"GreenfieldMoviemaxCinemasTrivandrum|9048",Executive,₹160,132,38,Malayalam,2D
+Wayanad,14:15,"BlueMoonTheatrePulpally|0d20",Audi2,₹105,168,0,Malayalam,2D
+Alappuzha,14:40,"EVMGRANDRGBLaser4K3DDOLBYCherthala|5c95",Platinum,₹170,23,3,Malayalam,2D
+Alappuzha,14:40,"EVMGRANDRGBLaser4K3DDOLBYCherthala|5c95",Gold,₹150,185,31,Malayalam,2D
+Wayanad,17:30,"BlueMoonTheatrePulpally|2fb4",Audi2,₹105,168,0,Malayalam,2D
+Kollam,18:15,"GmaxCinemasJerome3D71JBLKollam|da89",Green,₹180,86,40,Malayalam,2D
+Kozhikode,18:15,"AashirvadCineplexxKozhikode|6d11",Platinum,₹220,27,5,Malayalam,2D
+Kozhikode,18:15,"AashirvadCineplexxKozhikode|6d11",Gold,₹200,60,33,Malayalam,2D
+Palakkad,18:15,"PriyaCinemasComplex4KAtmosLaser3DPalakkad|4705",Executive,₹170,50,8,Malayalam,2D
+Palakkad,18:15,"PriyaCinemasComplex4KAtmosLaser3DPalakkad|4705",DressCircle,₹105,193,49,Malayalam,2D
+Ernakulam,18:30,"NewCentralTalkiesRGBLaser4K3DDolbyAtmos|ebe7",Platinum,₹260,11,8,Malayalam,2D
+Ernakulam,18:30,"NewCentralTalkiesRGBLaser4K3DDolbyAtmos|ebe7",Gold,₹200,129,57,Malayalam,2D
+Wayanad,20:40,"BlueMoonTheatrePulpally|a4a1",Audi2,₹105,168,0,Malayalam,2D
+Kozhikode,11:00,"MagicFramesCinemasRGBLaser4KDolbyAtmosKMallKakkattil|829c",Platinum,₹250,10,3,Malayalam,2D
+Kozhikode,11:00,"MagicFramesCinemasRGBLaser4KDolbyAtmosKMallKakkattil|829c",Gold,₹129.78,127,30,Malayalam,2D
