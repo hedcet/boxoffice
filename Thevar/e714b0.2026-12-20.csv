@@ -1,0 +1,16 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,09:30,"AromaScreen2Palakkad|5e29",KingCircle,₹129.8,235,0,Malayalam,2D
+Alappuzha,11:00,"SeethasTheatreAC2KAlappuzha|cd1a",Balcony,₹150,154,30,Malayalam,2D
+Alappuzha,11:00,"SeethasTheatreAC2KAlappuzha|cd1a",FirstClass,₹129,360,0,Malayalam,2D
+Trivandrum,11:15,"AriesplexSLCinemasCinionicDolbyAtmos|0faf",Executive,₹105,70,47,Malayalam,2D
+Palakkad,11:30,"BalaCinemasDolbyAtmosLaserTrippleBeam3D|122a",Platinum,₹160,14,6,Malayalam,2D
+Palakkad,11:30,"BalaCinemasDolbyAtmosLaserTrippleBeam3D|122a",Gold,₹105,133,4,Malayalam,2D
+Ernakulam,12:00,"SangeetaCinemaKochi|e48d",BlueCircle,₹170,187,20,Malayalam,2D
+Kollam,13:00,"MYCinemasHJComplexKarunagapally|2c69",Classic,₹170,118,45,Malayalam,2D
+Kannur,16:30,"ClassicCinemaRGBLaser4K3DDolbyTaliparamba|1949",Classic,₹150,349,44,Malayalam,2D
+Kannur,16:30,"RajadhaniCinemasPayyannur|f9d9",PlatinumCircle,₹130,88,34,Malayalam,2D
+Kollam,18:00,"DhanyaRemyaKollam|5c1b",Platinum,₹135,200,29,Malayalam,2D
+Thrissur,12:00,"AppasTheatreOppositeSrivarHotelGuruvayur|2a4c",Gold,₹129.8,160,0,Malayalam,2D
+Thrissur,12:00,"AppasTheatreOppositeSrivarHotelGuruvayur|2a4c",Silver,₹105,391,25,Malayalam,2D
+Thrissur,12:15,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|67a2",PlatinumCircle,₹160,141,25,Malayalam,2D
+Thrissur,12:15,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|67a2",GoldCircle,₹150,72,0,Malayalam,2D
