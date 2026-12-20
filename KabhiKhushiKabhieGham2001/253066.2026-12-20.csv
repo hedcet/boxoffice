@@ -1,0 +1,10 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,17:40,"PVRLULULuluInternationalShoppingMallTrivandrum|83eb",ReclinerRows,₹500,7,7,Hindi,2D
+Trivandrum,17:40,"PVRLULULuluInternationalShoppingMallTrivandrum|83eb",ClassicRows,₹180,77,21,Hindi,2D
+Trivandrum,17:40,"PVRLULULuluInternationalShoppingMallTrivandrum|83eb",ExtraLegroomRows,₹280,15,14,Hindi,2D
+Trivandrum,17:40,"PVRLULULuluInternationalShoppingMallTrivandrum|83eb",PrimeRows,₹250,45,31,Hindi,2D
+Ernakulam,22:00,"PVRMymoonKochi|f87e",ReclinerRows,₹299,10,4,Hindi,2D
+Ernakulam,22:00,"PVRMymoonKochi|f87e",ClassicRows,₹99,15,0,Hindi,2D
+Ernakulam,22:00,"PVRMymoonKochi|f87e",ExtraLegroomRows,₹169,12,6,Hindi,2D
+Ernakulam,22:00,"PVRMymoonKochi|f87e",ClassicPlusRows,₹139,36,4,Hindi,2D
+Ernakulam,22:00,"PVRMymoonKochi|f87e",PrimeRows,₹149,18,5,Hindi,2D
