@@ -1,0 +1,14 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kasaragod,10:30,"MoviemaxCircleKasaragod|508e",Max3,₹129.8,238,2,Malayalam,2D
+Kollam,14:30,"SeemaCineplexPathanapuram|2eb0",Signature,₹120,30,0,Malayalam,2D
+Kollam,14:30,"SeemaCineplexPathanapuram|2eb0",Classic,₹100,120,0,Malayalam,2D
+Kollam,16:00,"ARIESPLEXPUNALURRGBLASER4KATMOS|c7d1",Platinum,₹300,10,0,Malayalam,2D
+Kollam,16:00,"ARIESPLEXPUNALURRGBLASER4KATMOS|c7d1",Gold,₹200,9,0,Malayalam,2D
+Kollam,16:00,"ARIESPLEXPUNALURRGBLASER4KATMOS|c7d1",Executive,₹129.8,106,0,Malayalam,2D
+Idukki,17:00,"AashirvadCineplexxThodupuzha|b356",Gold,₹185,10,1,Malayalam,2D
+Idukki,17:00,"AashirvadCineplexxThodupuzha|b356",Silver,₹155,90,0,Malayalam,2D
+Kollam,18:00,"AashirvadCineplexxPathanapuram|fc8e",Sofa,₹290,16,1,Malayalam,2D
+Kollam,18:00,"AashirvadCineplexxPathanapuram|fc8e",Platinum,₹210,76,9,Malayalam,2D
+Kollam,18:00,"AashirvadCineplexxPathanapuram|fc8e",Gold,₹160,95,10,Malayalam,2D
+Ernakulam,14:00,"PVRForumMallNH47Kochi|589e",Classic,₹150,22,0,Malayalam,2D
+Ernakulam,14:00,"PVRForumMallNH47Kochi|589e",Elite,₹190,85,0,Malayalam,2D
