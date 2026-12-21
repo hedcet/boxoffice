@@ -1,0 +1,17 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,09:05,"CinepolisCentreSquareMallErnakulamKochi|193b",Normal,₹99,13,0,Malayalam,2D
+Ernakulam,09:05,"CinepolisCentreSquareMallErnakulamKochi|193b",Executive,₹99,26,0,Malayalam,2D
+Ernakulam,09:05,"CinepolisCentreSquareMallErnakulamKochi|193b",Premium,₹130,67,0,Malayalam,2D
+Ernakulam,12:55,"PVRForumMallNH47Kochi|5dd0",Classic,₹150,28,0,Malayalam,2D
+Ernakulam,12:55,"PVRForumMallNH47Kochi|5dd0",Elite,₹190,111,23,Malayalam,2D
+Ernakulam,12:55,"PVRForumMallNH47Kochi|5dd0",Recliner,₹400,8,7,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|f374",ReclinerRows,₹500,7,3,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|f374",ClassicRows,₹170,77,9,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|f374",ExtraLegroomRows,₹280,15,5,Malayalam,2D
+Trivandrum,14:20,"PVRLULULuluInternationalShoppingMallTrivandrum|f374",PrimeRows,₹190,45,7,Malayalam,2D
+Ernakulam,15:55,"CinepolisCentreSquareMallErnakulamKochi|3782",Normal,₹140,13,0,Malayalam,2D
+Ernakulam,15:55,"CinepolisCentreSquareMallErnakulamKochi|3782",Executive,₹150,26,0,Malayalam,2D
+Ernakulam,15:55,"CinepolisCentreSquareMallErnakulamKochi|3782",Premium,₹180,67,47,Malayalam,2D
+Ernakulam,22:45,"CinepolisCentreSquareMallErnakulamKochi|3ba5",Normal,₹140,13,3,Malayalam,2D
+Ernakulam,22:45,"CinepolisCentreSquareMallErnakulamKochi|3ba5",Executive,₹150,26,12,Malayalam,2D
+Ernakulam,22:45,"CinepolisCentreSquareMallErnakulamKochi|3ba5",Premium,₹170,67,53,Malayalam,2D
