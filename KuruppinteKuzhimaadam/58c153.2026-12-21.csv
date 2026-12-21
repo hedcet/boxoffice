@@ -1,0 +1,14 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,13:30,"AriesplexSLCinemasCinionicDolbyAtmos|296a",Executive,₹105,70,0,Malayalam,2D
+Pathanamthitta,14:00,"AashirvadCineplexxKadappra|f95e",SofaSeat,₹275,15,0,Malayalam,2D
+Pathanamthitta,14:00,"AashirvadCineplexxKadappra|f95e",Platinum,₹180,61,0,Malayalam,2D
+Pathanamthitta,14:00,"AashirvadCineplexxKadappra|f95e",Gold,₹160,130,0,Malayalam,2D
+Ernakulam,20:30,"ShenoysKochi|9483",Diamond,₹200.01,71,18,Malayalam,2D
+Kozhikode,11:30,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|e4ae",Executive,₹129.8,215,22,Malayalam,2D
+Kozhikode,11:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|941d",Executive,₹129.8,215,22,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caf",Classic,₹180,70,3,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caf",Prime,₹210,51,1,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|9caf",Recliner,₹400,7,0,Malayalam,2D
+Kozhikode,14:45,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|3821",Executive,₹129.8,215,22,Malayalam,2D
+Ernakulam,16:40,"PVRForumMallNH47Kochi|6e6b",Classic,₹150,22,0,Malayalam,2D
+Ernakulam,16:40,"PVRForumMallNH47Kochi|6e6b",Elite,₹190,85,0,Malayalam,2D
