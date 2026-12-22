@@ -1,0 +1,5 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,11:15,"AashirvadCineplexxKozhikode|df1c",Platinum,₹220,27,0,Malayalam,2D
+Kozhikode,11:15,"AashirvadCineplexxKozhikode|df1c",Gold,₹200,54,3,Malayalam,2D
+Kozhikode,14:15,"AashirvadCineplexxKozhikode|8339",Platinum,₹220,27,0,Malayalam,2D
+Kozhikode,14:15,"AashirvadCineplexxKozhikode|8339",Gold,₹200,54,0,Malayalam,2D
