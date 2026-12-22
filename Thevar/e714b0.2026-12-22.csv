@@ -1,0 +1,17 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,09:30,"AromaScreen2Palakkad|f193",KingCircle,₹129.8,235,0,Malayalam,2D
+Alappuzha,11:00,"SeethasTheatreAC2KAlappuzha|3401",Balcony,₹150,154,30,Malayalam,2D
+Alappuzha,11:00,"SeethasTheatreAC2KAlappuzha|3401",FirstClass,₹129,360,0,Malayalam,2D
+Trivandrum,11:15,"AriesplexSLCinemasCinionicDolbyAtmos|fa9a",Executive,₹105,70,28,Malayalam,2D
+Palakkad,11:30,"BalaCinemasDolbyAtmosLaserTrippleBeam3D|2329",Platinum,₹160,14,0,Malayalam,2D
+Palakkad,11:30,"BalaCinemasDolbyAtmosLaserTrippleBeam3D|2329",Gold,₹105,133,0,Malayalam,2D
+Ernakulam,12:00,"SangeetaCinemaKochi|e6b3",BlueCircle,₹170,187,18,Malayalam,2D
+Kollam,13:15,"MYCinemasHJComplexKarunagapally|dc7a",Classic,₹170,118,40,Malayalam,2D
+Kannur,16:30,"RajadhaniCinemasPayyannur|f31c",PlatinumCircle,₹130,88,21,Malayalam,2D
+Kannur,16:30,"ClassicCinemaRGBLaser4K3DDolbyTaliparamba|c8c5",Classic,₹150,349,44,Malayalam,2D
+Kollam,18:00,"DhanyaRemyaKollam|f693",Platinum,₹135,200,10,Malayalam,2D
+Kannur,19:30,"RajadhaniCinemasPayyannur|5426",PlatinumCircle,₹130,88,0,Malayalam,2D
+Thrissur,11:15,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|0166",PlatinumCircle,₹160,141,0,Malayalam,2D
+Thrissur,11:15,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|0166",GoldCircle,₹150,72,0,Malayalam,2D
+Thrissur,17:00,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|698f",PlatinumCircle,₹160,141,25,Malayalam,2D
+Thrissur,17:00,"ChembakasseryCinemasRGB4KLazerDolbyAtmos3DIrinjalakuda|698f",GoldCircle,₹150,72,0,Malayalam,2D
