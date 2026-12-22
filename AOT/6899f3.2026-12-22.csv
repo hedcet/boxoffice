@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,11:30,"LibertyParadiseThalassery|4ddf",Mini,₹129.8,250,182,Malayalam,2D
+Kannur,13:30,"SumangaliCinemasPayyannur|9dac",GoldenCircle,₹130,192,8,Malayalam,2D
+Kannur,14:45,"LibertyParadiseThalassery|decd",Mini,₹129.8,250,180,Malayalam,2D
+Kannur,16:30,"SumangaliCinemasPayyannur|6015",DiamondCircle,₹130,141,3,Malayalam,2D
+Kannur,18:00,"LibertyParadiseThalassery|5648",Mini,₹129.8,250,181,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|06c0",Sofa,₹250,13,11,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|06c0",Platinum,₹210,24,7,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|06c0",Gold,₹180,70,22,Malayalam,2D
+Kannur,19:30,"SumangaliCinemasPayyannur|6da3",DiamondCircle,₹130,141,12,Malayalam,2D
+Kannur,21:30,"LibertyParadiseThalassery|642b",Mini,₹129.8,250,177,Malayalam,2D
+Kozhikode,14:30,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|b6dd",Executive,₹129.8,215,13,Malayalam,2D
+Kozhikode,19:00,"MallikaPlexDolbyAtmosNearFerokeOldBridgeCalicut|7848",Executive,₹129.8,167,0,Malayalam,2D
