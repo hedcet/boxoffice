@@ -1,0 +1,8 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Wayanad,11:30,"VeenaVarnaTheatreMananthavadyAC2K3D|6b92",Diamond,₹129.8,224,0,Tamil,2D
+Wayanad,14:30,"VeenaVarnaTheatreMananthavadyAC2K3D|b13a",Diamond,₹129.8,224,0,Tamil,2D
+Wayanad,17:30,"VeenaVarnaTheatreMananthavadyAC2K3D|fc03",Diamond,₹129.8,224,0,Tamil,2D
+Wayanad,20:30,"VeenaVarnaTheatreMananthavadyAC2K3D|9f9a",Diamond,₹129.8,224,0,Tamil,2D
+Malappuram,14:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|2dc4",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,18:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|56ce",DiamondCircle,₹105,181,0,Tamil,2D
+Malappuram,21:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|f763",DiamondCircle,₹105,181,0,Tamil,2D
