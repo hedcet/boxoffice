@@ -1,0 +1,8 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,13:30,"AriesplexSLCinemasCinionicDolbyAtmos|d756",Executive,₹105,70,0,Malayalam,2D
+Ernakulam,15:00,"ShenoysKochi|94d4",Diamond,₹200.01,71,11,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|dd1d",Classic,₹180,70,0,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|dd1d",Prime,₹210,51,21,Malayalam,2D
+Trivandrum,13:55,"PVRLULULuluInternationalShoppingMallTrivandrum|dd1d",Recliner,₹400,7,5,Malayalam,2D
+Ernakulam,16:40,"PVRForumMallNH47Kochi|2056",Classic,₹92,22,0,Malayalam,2D
+Ernakulam,16:40,"PVRForumMallNH47Kochi|2056",Elite,₹149,85,5,Malayalam,2D
