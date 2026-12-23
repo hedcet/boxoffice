@@ -1,0 +1,12 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kannur,11:30,"LibertyParadiseThalassery|358a",Mini,₹129.8,250,7,Malayalam,2D
+Kannur,13:30,"SumangaliCinemasPayyannur|8330",GoldenCircle,₹130,192,15,Malayalam,2D
+Kannur,14:45,"LibertyParadiseThalassery|5375",Mini,₹129.8,250,11,Malayalam,2D
+Kannur,16:30,"SumangaliCinemasPayyannur|b987",DiamondCircle,₹130,141,3,Malayalam,2D
+Kannur,18:00,"LibertyParadiseThalassery|c539",Mini,₹129.8,250,0,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|3f0c",Sofa,₹250,13,7,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|3f0c",Platinum,₹210,24,6,Malayalam,2D
+Kollam,18:15,"AashirvadCineplexxKottiyam|3f0c",Gold,₹180,70,6,Malayalam,2D
+Kannur,19:30,"SumangaliCinemasPayyannur|ba04",DiamondCircle,₹130,141,4,Malayalam,2D
+Kannur,21:30,"LibertyParadiseThalassery|bb77",Mini,₹129.8,250,0,Malayalam,2D
+Kozhikode,14:30,"ARCRoseCinePalaceTripleBeam3DAgastiamuzhiMukkam|32bb",Executive,₹129.8,215,13,Malayalam,2D
