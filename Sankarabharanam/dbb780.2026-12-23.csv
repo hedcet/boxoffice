@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,13:30,"GreenfieldMoviemaxCinemasTrivandrum|0cee",Executive,₹160,132,0,Malayalam,2D
+Palakkad,18:15,"PriyaCinemasComplex4KAtmosLaser3DPalakkad|1ec5",Executive,₹170,50,3,Malayalam,2D
+Palakkad,18:15,"PriyaCinemasComplex4KAtmosLaser3DPalakkad|1ec5",DressCircle,₹105,193,19,Malayalam,2D
+Kollam,18:15,"GmaxCinemasJerome3D71JBLKollam|bf61",Green,₹180,86,0,Malayalam,2D
+Kozhikode,18:15,"AashirvadCineplexxKozhikode|4050",Platinum,₹220,27,0,Malayalam,2D
+Kozhikode,18:15,"AashirvadCineplexxKozhikode|4050",Gold,₹200,60,0,Malayalam,2D
+Ernakulam,18:30,"NewCentralTalkiesRGBLaser4K3DDolbyAtmos|dc4b",Platinum,₹260,11,2,Malayalam,2D
+Ernakulam,18:30,"NewCentralTalkiesRGBLaser4K3DDolbyAtmos|dc4b",Gold,₹200,129,0,Malayalam,2D
+Kozhikode,11:00,"MagicFramesCinemasRGBLaser4KDolbyAtmosKMallKakkattil|7d95",Platinum,₹250,10,3,Malayalam,2D
+Kozhikode,11:00,"MagicFramesCinemasRGBLaser4KDolbyAtmosKMallKakkattil|7d95",Gold,₹129.78,127,0,Malayalam,2D
