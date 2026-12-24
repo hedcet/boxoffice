@@ -1,0 +1,7 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kottayam,10:00,"MYCinemasThalayolaparambuKerala|5e52",Gold,₹105,144,6,Tamil,2D
+Alappuzha,13:45,"SaiCineplexxOachira|2abd",Diamond,₹250,26,0,Tamil,2D
+Alappuzha,13:45,"SaiCineplexxOachira|2abd",Gold,₹180,126,0,Tamil,2D
+Kottayam,18:00,"MYCinemasThalayolaparambuKerala|5d1c",Gold,₹105,144,6,Tamil,2D
+Alappuzha,20:30,"SaiCineplexxOachira|5381",Diamond,₹250,26,0,Tamil,2D
+Alappuzha,20:30,"SaiCineplexxOachira|5381",Gold,₹180,126,0,Tamil,2D
