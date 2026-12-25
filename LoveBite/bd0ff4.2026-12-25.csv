@@ -1,0 +1,15 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Kozhikode,12:45,"ARCCoronation4KDolbyAtmos|828d",Elite,₹160,146,22,Tamil,2D
+Palakkad,14:15,"DreambigGeetha4K3DKozhinjampara|29c9",Standard,₹129.8,231,4,Tamil,2D
+Palakkad,14:30,"AromaScreen2Palakkad|143d",KingCircle,₹129.8,235,43,Tamil,2D
+Palakkad,18:00,"RavirajComplexACKozhinjampara|1a74",FirstClass,₹129.8,163,18,Tamil,2D
+Trivandrum,18:00,"SreeKaleeswarySreeSaraswathy2K3DKaliyikkav|d729",RoyalCircle,₹160,87,50,Tamil,2D
+Palakkad,21:15,"AromaScreen2Palakkad|751a",KingCircle,₹129.8,235,14,Tamil,2D
+Palakkad,21:15,"DreambigGeetha4K3DKozhinjampara|8c96",Standard,₹129.8,231,14,Tamil,2D
+Trivandrum,21:45,"SreeKaleeswarySreeSaraswathy2K3DKaliyikkav|e762",RoyalCircle,₹160,87,70,Tamil,2D
+Ernakulam,15:45,"PVRForumMallNH47Kochi|f363",Classic,₹190,14,0,Tamil,2D
+Ernakulam,15:45,"PVRForumMallNH47Kochi|f363",Elite,₹240,125,113,Tamil,2D
+Ernakulam,15:45,"PVRForumMallNH47Kochi|f363",Recliner,₹500,8,8,Tamil,2D
+Trivandrum,15:50,"PVRLULULuluInternationalShoppingMallTrivandrum|6564",Classic,₹220,70,68,Tamil,2D
+Trivandrum,15:50,"PVRLULULuluInternationalShoppingMallTrivandrum|6564",Prime,₹250,51,51,Tamil,2D
+Trivandrum,15:50,"PVRLULULuluInternationalShoppingMallTrivandrum|6564",Recliner,₹500,7,7,Tamil,2D
