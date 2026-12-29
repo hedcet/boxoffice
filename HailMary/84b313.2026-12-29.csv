@@ -1,0 +1,13 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Malappuram,10:00,"MagicFramesCinemasSMallEdakkara|08f8",Premium,₹250,12,0,Malayalam,2D
+Malappuram,10:00,"MagicFramesCinemasSMallEdakkara|08f8",Executive,₹150,126,0,Malayalam,2D
+Malappuram,16:30,"MagicFramesCinemasSMallEdakkara|c834",Premium,₹250,12,0,Malayalam,2D
+Malappuram,16:30,"MagicFramesCinemasSMallEdakkara|c834",Executive,₹150,126,0,Malayalam,2D
+Ernakulam,19:45,"PVRForumMallNH47Kochi|5c35",Classic,₹92,22,1,Malayalam,2D
+Ernakulam,19:45,"PVRForumMallNH47Kochi|5c35",Elite,₹149,85,62,Malayalam,2D
+Trivandrum,21:30,"PVRLULULuluInternationalShoppingMallTrivandrum|e284",ReclinerRows,₹500,7,6,Malayalam,2D
+Trivandrum,21:30,"PVRLULULuluInternationalShoppingMallTrivandrum|e284",ClassicRows,₹180,77,8,Malayalam,2D
+Trivandrum,21:30,"PVRLULULuluInternationalShoppingMallTrivandrum|e284",ExtraLegroomRows,₹280,15,6,Malayalam,2D
+Trivandrum,21:30,"PVRLULULuluInternationalShoppingMallTrivandrum|e284",PrimeRows,₹250,45,16,Malayalam,2D
+Malappuram,22:30,"MagicFramesCinemasSMallEdakkara|edac",Premium,₹250,12,0,Malayalam,2D
+Malappuram,22:30,"MagicFramesCinemasSMallEdakkara|edac",Executive,₹150,126,0,Malayalam,2D
