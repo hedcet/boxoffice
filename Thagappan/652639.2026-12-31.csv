@@ -1,0 +1,12 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|62a1",Balcony,₹150,33,8,Tamil,2D
+Palakkad,14:00,"VrindavanTheatreKozhinjampara|62a1",FirstClass,₹120,152,7,Tamil,2D
+Kollam,16:00,"GmaxCinemasJerome3D71JBLKollam|22dc",Green,₹160,86,7,Tamil,2D
+Thrissur,17:00,"PalaxiCinemasHiLITEMallThrissur|35e9",Recliner,₹450,17,0,Tamil,2D
+Thrissur,17:00,"PalaxiCinemasHiLITEMallThrissur|35e9",Premium,₹220,120,14,Tamil,2D
+Thrissur,17:00,"PalaxiCinemasHiLITEMallThrissur|35e9",Executive,₹140,14,0,Tamil,2D
+Palakkad,18:00,"VrindavanTheatreKozhinjampara|4c86",Balcony,₹150,33,8,Tamil,2D
+Palakkad,18:00,"VrindavanTheatreKozhinjampara|4c86",FirstClass,₹120,152,5,Tamil,2D
+Palakkad,21:00,"VrindavanTheatreKozhinjampara|514a",Balcony,₹150,33,13,Tamil,2D
+Palakkad,21:00,"VrindavanTheatreKozhinjampara|514a",FirstClass,₹120,152,7,Tamil,2D
+Malappuram,11:30,"SreekumarPavithraTheatreAC2KPattambiRoadValanchery|2a8b",FirstClass,₹105,137,0,Tamil,2D
