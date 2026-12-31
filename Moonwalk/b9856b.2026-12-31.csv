@@ -1,0 +1,11 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Thrissur,10:30,"PalaxiCinemasHiLITEMallThrissur|af23",Recliner,₹450,17,0,Tamil,2D
+Thrissur,10:30,"PalaxiCinemasHiLITEMallThrissur|af23",Premium,₹220,120,17,Tamil,2D
+Thrissur,10:30,"PalaxiCinemasHiLITEMallThrissur|af23",Executive,₹140,14,0,Tamil,2D
+Palakkad,11:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|356c",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,11:00,"SathyaMovieHouse3DDolbyAtmosPalakkad|356c",EconomyClass,₹105,105,0,Tamil,2D
+Palakkad,21:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|66fa",FirstClass,₹129.8,422,0,Tamil,2D
+Palakkad,21:15,"SathyaMovieHouse3DDolbyAtmosPalakkad|66fa",EconomyClass,₹105,105,0,Tamil,2D
+Malappuram,11:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|d2e0",DiamondCircle,₹105,143,0,Tamil,2D
+Malappuram,14:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|f623",DiamondCircle,₹105,143,0,Tamil,2D
+Malappuram,18:30,"NaxaPopularFilmCity4K3DDolbyAtmosPerinthalmannaRoadValanchery|9ccb",DiamondCircle,₹105,143,0,Tamil,2D
