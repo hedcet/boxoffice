@@ -1,0 +1,7 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,19:05,"PVRForumMallNH47Kochi|137c",Classic,₹150,14,0,Malayalam,2D
+Ernakulam,19:05,"PVRForumMallNH47Kochi|137c",Elite,₹190,125,44,Malayalam,2D
+Ernakulam,19:05,"PVRForumMallNH47Kochi|137c",Recliner,₹400,8,6,Malayalam,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|992f",Classic,₹170,70,12,Malayalam,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|992f",Prime,₹230,51,42,Malayalam,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|992f",Recliner,₹450,7,7,Malayalam,2D
