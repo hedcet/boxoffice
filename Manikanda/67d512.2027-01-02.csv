@@ -1,0 +1,16 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Ernakulam,19:05,"PVRForumMallNH47Kochi|069f",Classic,₹170,14,0,Tamil,2D
+Ernakulam,19:05,"PVRForumMallNH47Kochi|069f",Elite,₹210,125,15,Tamil,2D
+Ernakulam,19:05,"PVRForumMallNH47Kochi|069f",Recliner,₹450,8,0,Tamil,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|4b80",Classic,₹170,70,0,Tamil,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|4b80",Prime,₹190,51,17,Tamil,2D
+Trivandrum,19:35,"PVRLULULuluInternationalShoppingMallTrivandrum|4b80",Recliner,₹350,7,5,Tamil,2D
+Ernakulam,19:40,"CinepolisCentreSquareMallErnakulamKochi|52b8",Normal,₹200,13,0,Tamil,2D
+Ernakulam,19:40,"CinepolisCentreSquareMallErnakulamKochi|52b8",Executive,₹220,26,0,Tamil,2D
+Ernakulam,19:40,"CinepolisCentreSquareMallErnakulamKochi|52b8",Premium,₹240,61,0,Tamil,2D
+Trivandrum,20:30,"CinepolisMOTEanchakkalThiruvananthapuram|4d4c",VipPremium,₹400,12,0,Tamil,2D
+Trivandrum,20:30,"CinepolisMOTEanchakkalThiruvananthapuram|4d4c",VipExecutive,₹350,18,0,Tamil,2D
+Kozhikode,21:30,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|7ba1",Normal,₹240,12,0,Tamil,2D
+Kozhikode,21:30,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|7ba1",Executive,₹280,39,0,Tamil,2D
+Kozhikode,21:30,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|7ba1",Premium,₹300,80,0,Tamil,2D
+Kozhikode,21:30,"CinepolisGokulamGalleriaMallArayidathupalamKozhikode|7ba1",PremiumXl,₹320,22,0,Tamil,2D
