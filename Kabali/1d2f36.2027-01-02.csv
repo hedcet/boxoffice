@@ -1,0 +1,15 @@
+City,Time(IST),Name,Area,Price,Capacity,Booked,Language,Format
+Trivandrum,11:00,"IMPBigScreenRGBLaser3DATMOSPadanthalumoodu|d06c",UniqueCircle,₹150,370,0,Tamil,2D
+Palakkad,11:00,"RavirajComplexACKozhinjampara|7d30",Recliner,₹300,15,0,Tamil,2D
+Palakkad,11:00,"RavirajComplexACKozhinjampara|7d30",FirstClass,₹129.8,234,21,Tamil,2D
+Idukki,11:30,"SilverHillsNaxaCinemas4KDolbyATMOS|4cee",Silver,₹160,172,0,Tamil,2D
+Palakkad,11:30,"SyndicateCinemasKoppam4KDolbyAtmosRGBLaser|c4dd",Platinum,₹250,20,0,Tamil,2D
+Palakkad,11:30,"SyndicateCinemasKoppam4KDolbyAtmosRGBLaser|c4dd",Gold,₹150,185,0,Tamil,2D
+Kollam,16:20,"DevaCarnivalCinemasDMallPunalur|5b83",Sofa,₹200,11,0,Tamil,2D
+Kollam,16:20,"DevaCarnivalCinemasDMallPunalur|5b83",Silver,₹150,147,6,Tamil,2D
+Palakkad,21:00,"AromaScreen2Palakkad|d425",KingCircle,₹129.8,235,3,Tamil,2D
+Palakkad,10:30,"LadderCinemas4KDolbyAtmosLakkidiOttapalam|bcaf",Executive,₹150,214,0,Tamil,2D
+Trivandrum,16:45,"PVRLULULuluInternationalShoppingMallTrivandrum|cc2c",Classic,₹170,70,5,Tamil,2D
+Trivandrum,16:45,"PVRLULULuluInternationalShoppingMallTrivandrum|cc2c",Prime,₹210,51,9,Tamil,2D
+Trivandrum,16:45,"PVRLULULuluInternationalShoppingMallTrivandrum|cc2c",Recliner,₹400,7,2,Tamil,2D
+Palakkad,18:30,"JayabharathTheatreKarayankaduVadakkencherry|b513",FirstClass,₹120,165,0,Tamil,2D
